@@ -62,10 +62,13 @@ Regression), 52.82% (SVM), 47.18% (KNN) and R² of about 0.00006. This repositor
 - Two features per classifier and no hyperparameter tuning or cross-validation.
 - The results suggest the selected features may have limited predictive value for the target labels; other feature combinations and modelling approaches have not been explored.
 ## Run it
-pip install -r requirements.txt
-Download the dataset, place cybersecurity_attacks.csv next to the notebook, and run
 
-cyber_threat_predictive_analytics.ipynb from top to bottom.
+```bash
+pip install -r requirements.txt
+```
+
+Download the dataset, place cybersecurity_attacks.csv next to the notebook, and runcyber_threat_predictive_analytics.ipynb from top to bottom.
+
 
 ## Files
 - cyber_threat_predictive_analytics.ipynb: full pipeline with outputs
