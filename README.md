@@ -67,7 +67,7 @@ Regression), 52.82% (SVM), 47.18% (KNN) and R² of about 0.00006. This repositor
 pip install -r requirements.txt
 ```
 
-Download the dataset, place cybersecurity_attacks.csv next to the notebook, and runcyber_threat_predictive_analytics.ipynb from top to bottom.
+Download the dataset, place cybersecurity_attacks.csv next to the notebook, and run cyber_threat_predictive_analytics.ipynb from top to bottom.
 
 
 ## Files
